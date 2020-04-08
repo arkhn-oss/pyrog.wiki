@@ -5,6 +5,24 @@ This guide explains how to use pyrog to transform medical data into interoperabl
 
 ## Create a new source
 
+The first step when you start mapping is to create a new source in pyrog. To do so, some data are required :
+
+* The template name
+* The source name
+* The json database scheme
+* (optional) An existing mapping
+
+
+## Connect the new source to a database 
+
+To connect to a database, the parameters required are :
+
+* The host ip
+* The port
+* The database name
+* The login
+* The password
+
 
 ## Add a new resource
 
