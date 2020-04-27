@@ -12,10 +12,9 @@ The pyrog validator functionnality allows data experts to add comment and valida
 
 3. Select the resource you want to validate (Mimic demo in the example)
 
-![image 2](https://user-images.githubusercontent.com/48218773/80395097-0a352500-88b3-11ea-973d-dbed436af0f8.png)
-
-
 First, click on the blue button (Select a resource), then select the resource you want to validate. On the left, you will see the name of the FHIR resource type, and on the right, its label.
+
+![image 2](https://user-images.githubusercontent.com/48218773/80395097-0a352500-88b3-11ea-973d-dbed436af0f8.png)
 
 When a resource is selected, you will see the FHIR tree appearing on the left.
 
@@ -23,15 +22,13 @@ When a resource is selected, you will see the FHIR tree appearing on the left.
 
 ![image 3](https://user-images.githubusercontent.com/48218773/80395125-10c39c80-88b3-11ea-997c-c2ddb61ad98a.png)
 
-
 You will see on the right part the mapping tool :
 * At the top, the corresponding column from the source table or a static value.
 * at the bottom, an array where you can visualise the source table
 
-
 5. Commenting
 
-You can add comments at the bottom of the page for each mapped attributes. Don't hesitate to comment if you have any doubt or if you validate this mapping
+You can add comments at the bottom of the page for each mapped attributes. Don't hesitate to comment if you have any doubt or if you validate this mapping. You can also click on the green tick to validate the attribute.
 
 ![image](https://user-images.githubusercontent.com/48218773/80396516-0acebb00-88b5-11ea-8eef-1400f2080d18.png)
 ------------
