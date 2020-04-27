@@ -4,7 +4,7 @@ The pyrog validator functionnality allows data experts to add comment and valida
 
 1. Connect to [pyrog](https://pyrog.arkhn.com/login) with the given credentials on 
 
-![](https://gitlab.com/arkhn/pyrog/-/wikis/uploads/0758cac2f9eca4973956f2bdffc6ca19/image.png)
+![error](https://drive.google.com/file/d/15s9hxoMhSfzttb2JHpFs_KMrJBHNerhM/view?usp=sharing)
 
 2. Select the source to validate
 
